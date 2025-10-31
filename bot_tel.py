@@ -30,7 +30,7 @@ from dotenv import load_dotenv
 # ---------- بارگذاری تنظیمات ----------
 load_dotenv()
 
-TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
+TELEGRAM_TOKEN = os.getenv("8057115393:AAHKu-N24lgIP-W62DoLiKDyVqVGaqcQJzg")
 ADMIN_IDS = {5222634768}  # فقط تو دسترسی داری
 
 TMP_DIR = Path("tmp")
